@@ -1,115 +1,149 @@
-# Hi 👋, I'm Manish Adhikari
 
-### QA Automation Engineer | Python | Pytest | Playwright
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=QA+Automation+with+Python;API+Testing+with+Pytest;Web+Automation+with+Playwright;Passionate+About+Software+Quality" alt="Typing SVG" />
-</p>
+# Hi, I'm Manish Adhikari 👋
 
-## 👨‍💻 About Me
+### Aspiring QA Automation Engineer | Python | Pytest | Playwright
 
-- 🎓 BCA Student at La Grande International College, Pokhara University.
-- 🤖 Focused on QA Automation using Python, Pytest, and Playwright.
-- 🧪 Experienced in REST API testing and functional testing.
-- 🔍 Interested in building reusable automation frameworks.
-- 🚀 Hands-on testing experience with ServeIQ Nepal.
-- 📊 Familiar with Pytest HTML and Allure test reporting.
-- 🌐 Portfolio: [Manishadhikari11.com.np](https://manishadhikari11.com.np)
-- 📫 Email: [adhikarimanish2006@gmail.com](mailto:adhikarimanish2006@gmail.com)
+I am passionate about Software Quality Assurance and Automation Testing. I enjoy identifying bugs, validating application functionality, and building reliable automated test solutions.
 
-## 🛠️ Tech Stack & Tools
+Currently, I am focusing on **Python-based API and UI Automation** using Pytest and Playwright while continuously improving my software testing and programming skills.
 
-### 🤖 Automation & Programming
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytest,playwright" alt="Python Pytest Playwright" />
-</p>
-
-### 🧪 API & Manual Testing
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postman,selenium" alt="Postman Selenium" />
-</p>
-
-- Python Requests
-- REST API Testing
-- Functional Testing
-- Regression Testing
-- Test Case Design
-
-### 📊 Test Reporting
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Pytest-Testing-blue?style=for-the-badge&logo=pytest" alt="Pytest"/>
-  <img src="https://img.shields.io/badge/Allure-Reports-orange?style=for-the-badge" alt="Allure"/>
-</p>
-
-### 🗄️ Database & Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode" alt="Tools"/>
-</p>
-
-## 🚀 Featured Projects
-
-### 1. ServeIQ Nepal – API Testing & Automation
-
-- Tested REST APIs using Postman and Python Requests.
-- Automated API test cases using Pytest.
-- Validated authentication and authorization.
-- Tested Organization, Dashboard, and Operations APIs.
-- Implemented reusable API clients and fixtures.
-- Generated Pytest HTML and Allure reports.
-
-### 2. Python API Automation Framework
-
-- Built a reusable API automation framework.
-- Implemented GET, POST, PUT, and DELETE methods.
-- Created reusable authentication fixtures.
-- Practiced parameterization and negative testing.
-- Implemented assertions and response validation.
-- Generated automated test reports.
-
-### 3. Playwright UI Automation
-
-- Browser automation using Playwright with Python.
-- Practicing CSS selectors, XPath, and Playwright locators.
-- Automating login and web application workflows.
-- Integrating Playwright with Pytest.
-- Learning browser contexts, sessions, and test isolation.
-
-## 📚 Currently Learning
-
-- Advanced Python Test Automation
-- Pytest Fixtures and Framework Architecture
-- Playwright UI Automation
-- API + UI Automation Integration
-- CI/CD for Automated Testing
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/Manishadh10" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
-  </a>
-  <a href="mailto:adhikarimanish2006@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail"/>
-  </a>
-  <a href="https://manishadhikari11.com.np" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge" height="28" alt="Portfolio"/>
-  </a>
-</p>
-
-- 🌐 Portfolio: [Manishadhikari11.com.np](https://manishadhikari11.com.np)
-- 💻 GitHub: [Manishadh10](https://github.com/Manishadh10)
-- 📧 Email: [adhikarimanish2006@gmail.com](mailto:adhikarimanish2006@gmail.com)
+- 🔭 Working on Python API Automation and UI Testing
+- 🌱 Currently learning Playwright with Python and Pytest
+- 🧪 Interested in Manual Testing, API Testing, and Automation Framework Development
+- 🎓 BCA Student at La Grandee International College, Pokhara University
+- 🌐 Portfolio: [www.manishadhikari11.com.np](https://www.manishadhikari11.com.np)
 
 ---
 
-<p align="center">
-  <i>Automating Quality, One Test at a Time.</i>
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="45" alt="Python"/></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="45" alt="Java"/></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Manishadh10&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+- Object-Oriented Programming (OOP)
+- File Handling
+- Exception Handling
+- Python Fundamentals
+
+### QA & Automation Testing
+
+<p>
+<a href="https://www.pytest.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="45" alt="Pytest"/></a>
+<a href="https://playwright.dev/python/"><img src="https://playwright.dev/img/playwright-logo.svg" height="45" alt="Playwright"/></a>
+<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" height="45" alt="Postman"/></a>
 </p>
+
+- Manual Testing
+- API Testing
+- Python Requests
+- Pytest Automation
+- Playwright UI Automation *(Currently Learning)*
+- Positive, Negative & Boundary Testing
+- Authentication & Authorization Testing
+- Test Fixtures & Parametrization
+- Pytest HTML & Allure Reporting
+
+### Databases
+
+<p>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL"/></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgresql" height="45" alt="PostgreSQL"/></a>
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="45" alt="MongoDB"/></a>
+<a href="https://www.microsoft.com/en-us/sql-server"><img src="https://img.icons8.com/color/48/microsoft-sql-server.png" height="45" alt="MS SQL Server"/></a>
+</p>
+
+### Data Science & Analytics
+
+<p>
+<a href="https://numpy.org/"><img src="https://skillicons.dev/icons?i=numpy" height="45" alt="NumPy"/></a>
+<a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45" alt="Pandas"/></a>
+<a href="https://matplotlib.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="45" alt="Matplotlib"/></a>
+</p>
+
+- Data Analysis and Visualization
+- Basic Machine Learning
+
+### Tools & Platforms
+
+<p>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="45" alt="Git"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code"/></a>
+</p>
+
+- Postman
+- Pytest HTML
+- Allure Reports
+
+---
+
+## 🧪 QA Automation Projects
+
+### Python API Automation Framework
+
+A reusable API automation framework built using Python, Pytest, and Requests.
+
+- Automated GET, POST, PUT, and DELETE requests.
+- Implemented reusable API client methods.
+- Used fixtures for authentication and test setup.
+- Implemented parametrized tests and custom markers.
+- Covered positive, negative, and boundary test scenarios.
+- Generated HTML and Allure test reports.
+
+### ServeIQ Nepal – Application Testing
+
+Practical testing of a restaurant management application.
+
+- Tested authentication and authorization.
+- Validated Organization and Dashboard APIs.
+- Tested Notifications and Operations APIs.
+- Performed API validation using Postman and Python automation.
+- Tested positive, negative, and boundary scenarios.
+- Practiced UI automation using Playwright.
+
+---
+
+## 📚 Currently Learning
+
+- Playwright with Python
+- Advanced Pytest
+- UI Automation Framework Design
+- Browser Context and Session Management
+- Reliable End-to-End Test Automation
+
+---
+
+## 📊 GitHub Statistics
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=Manishadh10&show_icons=true&theme=tokyonight" height="165" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manishadh10&layout=compact&theme=tokyonight" height="165" alt="Top Languages"/>
+</p>
+
+<p>
+<img src="https://streak-stats.demolab.com?user=Manishadh10&theme=tokyonight" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+<a href="https://github.com/Manishadh10"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/></a>
+<a href="https://www.manishadhikari11.com.np/"><img src="https://img.icons8.com/color/48/domain.png" height="40" alt="Portfolio"/></a>
+<a href="mailto:adhikarimanish2006@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/></a>
+</p>
+
+- **GitHub:** [Manishadh10](https://github.com/Manishadh10)
+- **Portfolio:** [manishadhikari11.com.np](https://www.manishadhikari11.com.np/)
+- **Email:** [adhikarimanish2006@gmail.com](mailto:adhikarimanish2006@gmail.com)
+
+---
+
+⭐ *Always learning, testing, automating, and improving software quality.*
+
